@@ -33,7 +33,7 @@ dirb $U $W -X .jsp,.txt -z 100
 | Requests downloaded | 1918 (959 words × 2 extensions) |
 | Results | 6 |
 
-![DIRB extension scan output](images/dirb-jsp-scan.png)
+
 
 ## Results
 
